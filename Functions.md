@@ -1,0 +1,1 @@
+hello() - prints a message to a new user
